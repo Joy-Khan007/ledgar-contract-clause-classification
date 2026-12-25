@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data, models & checkpoints
+data/
+models/
+checkpoints/
+results/
+logs/
+wandb/
+*.pt
+*.bin
+*.safetensors
+*.h5
+*.keras
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
